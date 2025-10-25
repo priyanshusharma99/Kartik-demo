@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    width: 100%;
+    height: 100%;
+}
+
+body{
+    background-color: black;
+    color: #fff;
+}
+
+nav{
+    display:flex;
+    justify-content: space-between;
+    padding: 50px;
+    align-items: center;
+    
+}
+
+ul{
+    display: flex;
+    gap: 50px;
+}
+
+li{
+    list-style: none;
+}
+
+.logo{
+    font-size: 2rem;
+
+}
+
+.main{
+    width: 100%;
+    display: flex;
+    font-size: 3rem;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 100px;
+}
+
+.about{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.btn{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    gap: 20px;
+    
+}
+
+button{
+    font-size: 1.5rem;
+    padding: 5px 10px;
+    border-radius: 10px;
+    background-color: orange;
+}
+
+.explorebtn{
+    background: none;
+    color: #fff;
+    border: 1px solid white;
+
+}
+
+.resumebtn{
+    border: none;
+}
+
+.resumebtn:hover{
+    background-color: rgb(206, 142, 23);
+}
+
+.explorebtn:hover{
+    background-color: grey;
+}
+
+.arrow{
+    justify-content: center;
+    display: flex;
+    width: 100%;
+    font-size: 30px;
+    margin-top: 10vh;
+}
+
+.bor{
+    border: 2px solid red;
+}
+
+.about2{
+    margin-top: 17rem;
+    display: flex;
+    flex-direction: column;
+    border: 5px solid white;
+    padding: 10px;
+    width: 50%;
+    margin-left: 20px;
+}
+
+#about3{
+    font-size: 3rem;
+}
+
+.content{
+    font-size: 1.5rem;
+}
